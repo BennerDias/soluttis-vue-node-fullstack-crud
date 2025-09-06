@@ -1,73 +1,101 @@
-# 🌐 Soluttis - Gestão de Leads e Parceiros
+# Soluttis - Sistema Web Completo 🚀
 
-Projeto apenas para fins educacionais.
+Este projeto foi desenvolvido com foco em **apresentar um sistema web fullstack** que combina **Frontend em Vue.js** e **Backend em Node.js/Express**, aplicando boas práticas de organização de código, autenticação e manipulação de banco de dados.  
 
-Bem-vindo à aplicação da **Soluttis**, um sistema completo de apresentação institucional com captura de leads e painel administrativo para gerenciamento de potenciais parceiros.
-
----
-
-## 📋 Descrição do Projeto
-
-Este projeto consiste em uma **landing page institucional** com as seguintes seções:
-
-- Apresentação da empresa
-- Quem somos
-- Sócios fundadores
-- Nossos parceiros
-- Área "Seja um parceiro" (formulário de leads)
-
-Usuários interessados podem se cadastrar para que a empresa entre em contato posteriormente.
-
-A aplicação possui um **painel administrativo exclusivo** para visualizar, editar e excluir os cadastros de leads.
+O sistema possui tanto a parte **institucional** (landing page) quanto a parte **administrativa** (CRUD protegido por login).  
 
 ---
 
-## 🚀 Tecnologias Utilizadas
+## 📌 Funcionalidades
 
-### 🖥️ Front-end
-- [Vue.js](https://vuejs.org/)
-- JavaScript
-- [Bootstrap 5](https://getbootstrap.com/)
-- PrimeVue 
-- HTML5 + CSS3
-
-### ⚙️ Back-end
-- [Node.js](https://nodejs.org/)
-- [Express.js](https://expressjs.com/)
-- [PostgreSQL](https://www.postgresql.org/)
+✅ Página inicial responsiva com seções institucionais  
+✅ Área "Quem Somos"  
+✅ Apresentação dos Sócios  
+✅ Exibição de Parceiros  
+✅ Formulário de contato (Fale Conosco)  
+✅ Área administrativa protegida por login  
+✅ Sistema de gestão de cadastros (CRUD completo: Criar, Ler, Editar, Deletar)  
+✅ Integração real com banco de dados  
 
 ---
 
-## 🔒 Autenticação
+## 🖼️ Screenshots
 
-O sistema conta com **login exclusivo para administradores**, permitindo acesso a uma área restrita com a **lista de leads cadastrados**.
-para testar essa funcionalidade o login é :
-benner, senha: 123456
+### 🏠 Home
+![Home](./docs/Home.png)
 
+### ℹ️ Quem Somos
+![Quem Somos](./docs/quem_somos.png)
+
+### 👨‍💼 Sócios
+![Sócios](./docs/socios.png)
+
+### 🤝 Parceiros
+![Parceiros](./docs/parceiros.png)
+
+### 🗂️ Gestão de Cadastros (CRUD)
+![Gestão de Cadastros](./docs/gestao_de_cadastros.png)
+
+### 📩 Fale Conosco
+![Fale Conosco](./docs/fale_conosco.png)
 
 ---
 
-## 🛠 Funcionalidades
+## 🔑 Login de Acesso (Área Administrativa)
 
-### Público geral:
-- Acessar informações institucionais
-- Se cadastrar como parceiro através do formulário
+Para acessar a área de **Gestão de Cadastros** é necessário realizar login:  
 
-### Administrador:
-- Login seguro com autenticação
-- Visualizar todos os leads
-- Editar informações dos leads
-- Excluir registros indesejados
+- **Usuário:** `benner`  
+- **Senha:** `123456`  
+
+Após o login, o sistema libera acesso ao CRUD, garantindo que apenas usuários autorizados possam manipular os dados.  
 
 ---
 
-## 🧪 Como rodar o projeto localmente
+## ⚙️ Tecnologias Utilizadas
 
-### Pré-requisitos:
-- Node.js e npm instalados
-- PostgreSQL configurado e em execução
+### **Frontend**
+- Vue.js 3
+- Vue Router
+- Bootstrap / BootstrapVue
+- PrimeVue (UI components)
+- SweetAlert2
 
-### 1. Clone o repositório:
+### **Backend**
+- Node.js
+- Express.js
+- Dotenv (variáveis de ambiente)
+- Integração com Banco de Dados (PostgreSQL/MySQL, configurável)
+
+---
+
+## 📂 Estrutura de Pastas
+
 ```bash
-git clone https://github.com/BennerDias/Soluttis-vue-FrontAndBack
-cd seu-repositorio
+soluttis-vue-fullstack/
+│
+├── backend/               # API em Node.js
+│   ├── src/
+│   │   ├── controllers/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   └── index.js
+│   ├── .env
+│   ├── package.json
+│   └── server.js
+│
+├── frontend/              # Aplicação Vue.js
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── views/
+│   │   ├── router/
+│   │   └── store/
+│   ├── babel.config.js
+│   ├── vue.config.js
+│   ├── package.json
+│   └── README.md
+│
+└── README.md              # Documentação principal
